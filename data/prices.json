@@ -1,234 +1,234 @@
 {
-  "generated_at": "2026-12-09T04:43:05+09:00",
+  "generated_at": "2026-12-10T07:43:13+09:00",
   "source": "Yahoo Finance (yfinance)",
   "prices": {
     "4063": {
-      "close": 5707.0,
+      "close": 5749.0,
       "high52": 7930.0,
-      "drawdown_pct": -28.03,
-      "asof": "2026-12-08"
+      "drawdown_pct": -27.5,
+      "asof": "2026-12-09"
     },
     "3436": {
-      "close": 2220.0,
+      "close": 2211.0,
       "high52": 5939.0,
-      "drawdown_pct": -62.62,
-      "asof": "2026-12-08"
+      "drawdown_pct": -62.77,
+      "asof": "2026-12-09"
     },
     "4186": {
-      "close": 7126.0,
+      "close": 7129.0,
       "high52": 12925.0,
-      "drawdown_pct": -44.87,
-      "asof": "2026-12-08"
+      "drawdown_pct": -44.84,
+      "asof": "2026-12-09"
     },
     "7741": {
-      "close": 25520.0,
+      "close": 24795.0,
       "high52": 30400.0,
-      "drawdown_pct": -16.05,
-      "asof": "2026-12-08"
+      "drawdown_pct": -18.44,
+      "asof": "2026-12-09"
     },
     "8035": {
-      "close": 8335.0,
+      "close": 8078.0,
       "high52": 16252.0,
-      "drawdown_pct": -48.71,
-      "asof": "2026-12-08"
+      "drawdown_pct": -50.3,
+      "asof": "2026-12-09"
     },
     "6146": {
-      "close": 45170.0,
+      "close": 44910.0,
       "high52": 91680.0,
-      "drawdown_pct": -50.73,
-      "asof": "2026-12-08"
+      "drawdown_pct": -51.01,
+      "asof": "2026-12-09"
     },
     "4109": {
-      "close": 4480.0,
+      "close": 4475.0,
       "high52": 8100.0,
-      "drawdown_pct": -44.69,
-      "asof": "2026-12-08"
+      "drawdown_pct": -44.75,
+      "asof": "2026-12-09"
     },
     "5384": {
-      "close": 2860.0,
+      "close": 2837.0,
       "high52": 5090.0,
-      "drawdown_pct": -43.81,
-      "asof": "2026-12-08"
+      "drawdown_pct": -44.26,
+      "asof": "2026-12-09"
     },
     "4004": {
-      "close": 13205.0,
+      "close": 13870.0,
       "high52": 20495.0,
-      "drawdown_pct": -35.57,
-      "asof": "2026-12-08"
+      "drawdown_pct": -32.32,
+      "asof": "2026-12-09"
     },
     "2802": {
-      "close": 4267.0,
+      "close": 4336.0,
       "high52": 6340.0,
-      "drawdown_pct": -32.7,
-      "asof": "2026-12-08"
+      "drawdown_pct": -31.61,
+      "asof": "2026-12-09"
     },
     "7751": {
-      "close": 5100.0,
+      "close": 5052.0,
       "high52": 5134.0,
-      "drawdown_pct": -0.66,
-      "asof": "2026-12-08"
+      "drawdown_pct": -1.6,
+      "asof": "2026-12-09"
     },
     "6920": {
-      "close": 36660.0,
+      "close": 36670.0,
       "high52": 58580.0,
-      "drawdown_pct": -37.42,
-      "asof": "2026-12-08"
+      "drawdown_pct": -37.4,
+      "asof": "2026-12-09"
     },
     "6965": {
-      "close": 2202.5,
+      "close": 2178.5,
       "high52": 3100.0,
-      "drawdown_pct": -28.95,
-      "asof": "2026-12-08"
+      "drawdown_pct": -29.73,
+      "asof": "2026-12-09"
     },
     "6981": {
-      "close": 5453.0,
+      "close": 5392.0,
       "high52": 12895.0,
-      "drawdown_pct": -57.71,
-      "asof": "2026-12-08"
+      "drawdown_pct": -58.19,
+      "asof": "2026-12-09"
     },
     "6273": {
-      "close": 60510.0,
+      "close": 62370.0,
       "high52": 86800.0,
-      "drawdown_pct": -30.29,
-      "asof": "2026-12-08"
+      "drawdown_pct": -28.15,
+      "asof": "2026-12-09"
     },
     "5333": {
-      "close": 4571.0,
+      "close": 4616.0,
       "high52": 7894.0,
-      "drawdown_pct": -42.1,
-      "asof": "2026-12-08"
+      "drawdown_pct": -41.53,
+      "asof": "2026-12-09"
     },
     "7733": {
-      "close": 2011.0,
+      "close": 2005.0,
       "high52": 2210.5,
-      "drawdown_pct": -9.03,
-      "asof": "2026-12-08"
+      "drawdown_pct": -9.3,
+      "asof": "2026-12-09"
     },
     "3402": {
-      "close": 1460.0,
+      "close": 1445.0,
       "high52": 1529.5,
-      "drawdown_pct": -4.54,
-      "asof": "2026-12-08"
+      "drawdown_pct": -5.52,
+      "asof": "2026-12-09"
     },
     "5631": {
-      "close": 5065.0,
+      "close": 5184.0,
       "high52": 10620.0,
-      "drawdown_pct": -52.31,
-      "asof": "2026-12-08"
+      "drawdown_pct": -51.19,
+      "asof": "2026-12-09"
     },
     "7309": {
-      "close": 21325.0,
+      "close": 21065.0,
       "high52": 22120.0,
-      "drawdown_pct": -3.59,
-      "asof": "2026-12-08"
+      "drawdown_pct": -4.77,
+      "asof": "2026-12-09"
     },
     "6324": {
-      "close": 4245.0,
+      "close": 4624.0,
       "high52": 9150.0,
-      "drawdown_pct": -53.61,
-      "asof": "2026-12-08"
+      "drawdown_pct": -49.46,
+      "asof": "2026-12-09"
     },
     "6268": {
-      "close": 3580.0,
+      "close": 3715.0,
       "high52": 6113.0,
-      "drawdown_pct": -41.44,
-      "asof": "2026-12-08"
+      "drawdown_pct": -39.23,
+      "asof": "2026-12-09"
     },
     "6954": {
-      "close": 5510.0,
+      "close": 5622.0,
       "high52": 8880.0,
-      "drawdown_pct": -37.95,
-      "asof": "2026-12-08"
+      "drawdown_pct": -36.69,
+      "asof": "2026-12-09"
     },
     "6503": {
-      "close": 4943.0,
+      "close": 4873.0,
       "high52": 6686.0,
-      "drawdown_pct": -26.07,
-      "asof": "2026-12-08"
+      "drawdown_pct": -27.12,
+      "asof": "2026-12-09"
     },
     "7011": {
-      "close": 3020.0,
+      "close": 3031.0,
       "high52": 5208.0,
-      "drawdown_pct": -42.01,
-      "asof": "2026-12-08"
+      "drawdown_pct": -41.8,
+      "asof": "2026-12-09"
     },
     "7013": {
-      "close": 2555.0,
+      "close": 2606.0,
       "high52": 4698.0,
-      "drawdown_pct": -45.62,
-      "asof": "2026-12-08"
+      "drawdown_pct": -44.53,
+      "asof": "2026-12-09"
     },
     "6701": {
-      "close": 5313.0,
+      "close": 5550.0,
       "high52": 6036.0,
-      "drawdown_pct": -11.98,
-      "asof": "2026-12-08"
+      "drawdown_pct": -8.05,
+      "asof": "2026-12-09"
     },
     "7012": {
-      "close": 1746.5,
+      "close": 1800.5,
       "high52": 3766.0,
-      "drawdown_pct": -53.62,
-      "asof": "2026-12-08"
+      "drawdown_pct": -52.19,
+      "asof": "2026-12-09"
     },
     "8058": {
-      "close": 5340.0,
+      "close": 5250.0,
       "high52": 6012.0,
-      "drawdown_pct": -11.18,
-      "asof": "2026-12-08"
+      "drawdown_pct": -12.67,
+      "asof": "2026-12-09"
     },
     "8031": {
-      "close": 4704.0,
+      "close": 4649.0,
       "high52": 6675.0,
-      "drawdown_pct": -29.53,
-      "asof": "2026-12-08"
+      "drawdown_pct": -30.35,
+      "asof": "2026-12-09"
     },
     "8001": {
-      "close": 2328.0,
+      "close": 2287.0,
       "high52": 2435.5,
-      "drawdown_pct": -4.41,
-      "asof": "2026-12-08"
+      "drawdown_pct": -6.1,
+      "asof": "2026-12-09"
     },
     "8053": {
-      "close": 1628.0,
+      "close": 1606.5,
       "high52": 1943.8,
-      "drawdown_pct": -16.24,
-      "asof": "2026-12-08"
+      "drawdown_pct": -17.35,
+      "asof": "2026-12-09"
     },
     "8002": {
-      "close": 4730.0,
+      "close": 4681.0,
       "high52": 6328.0,
-      "drawdown_pct": -25.25,
-      "asof": "2026-12-08"
+      "drawdown_pct": -26.03,
+      "asof": "2026-12-09"
     },
     "6857": {
-      "close": 27780.0,
+      "close": 26760.0,
       "high52": 41990.0,
-      "drawdown_pct": -33.84,
-      "asof": "2026-12-08"
+      "drawdown_pct": -36.27,
+      "asof": "2026-12-09"
     },
     "6951": {
-      "close": 7301.0,
+      "close": 7317.0,
       "high52": 9255.0,
-      "drawdown_pct": -21.11,
-      "asof": "2026-12-08"
+      "drawdown_pct": -20.94,
+      "asof": "2026-12-09"
     },
     "7701": {
-      "close": 4920.0,
+      "close": 4879.0,
       "high52": 5040.0,
-      "drawdown_pct": -2.38,
-      "asof": "2026-12-08"
+      "drawdown_pct": -3.19,
+      "asof": "2026-12-09"
     },
     "4901": {
-      "close": 3874.0,
+      "close": 3894.0,
       "high52": 3983.0,
-      "drawdown_pct": -2.74,
-      "asof": "2026-12-08"
+      "drawdown_pct": -2.23,
+      "asof": "2026-12-09"
     },
     "4568": {
-      "close": 3007.0,
+      "close": 3030.0,
       "high52": 3625.0,
-      "drawdown_pct": -17.05,
-      "asof": "2026-12-08"
+      "drawdown_pct": -16.41,
+      "asof": "2026-12-09"
     }
   }
 }
